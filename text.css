@@ -1,0 +1,33 @@
+
+form{
+    height: 250px;
+    width: 250px;
+    margin-top: 5%;
+    border-radius: 10px;
+    
+}
+table{
+    background-color: rgb(255, 255, 255);
+border-radius: 10px;
+}
+.but{
+    /* margin-left: 10px; */
+    height: 40px;
+    width: 45px;
+    background-color: rgb(255, 255, 255);
+}
+.bt1{
+ height: 40px;
+    width: 45px;
+    margin-left: 3px;
+}
+#img{
+    height: 20px;
+    width: 20px;
+}
+body{
+background-color: rgb(247, 208, 243);
+}
+p{
+    color: rgb(0, 0, 0);
+}
